@@ -1,0 +1,272 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f7f7f4">
+  <meta name="description" content="ابزار رایگان برنامه‌ریزی و تخمین قبولی آزمون‌های تیزهوشان و نمونه دولتی پایه نهم">
+  <title>نهم‌یار | ابزار هوشمند آزمون نهم</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" aria-label="منوی اصلی">
+      <a class="brand" href="#dashboard" data-page-link="dashboard" aria-label="نهم‌یار، صفحه اصلی">
+        <span class="brand-mark">نـ</span>
+        <span><strong>نهم‌یار</strong><small>مسیر روشنِ قبولی</small></span>
+      </a>
+
+      <nav class="side-nav">
+        <p class="nav-caption">ابزارهای من</p>
+        <button class="nav-item active" data-page="dashboard">
+          <svg aria-hidden="true"><use href="#i-home"/></svg><span>نمای کلی</span>
+        </button>
+        <button class="nav-item" data-page="timer">
+          <svg aria-hidden="true"><use href="#i-clock"/></svg><span>تایمر مطالعه</span>
+        </button>
+        <button class="nav-item" data-page="percent">
+          <svg aria-hidden="true"><use href="#i-percent"/></svg><span>محاسبه درصد</span>
+        </button>
+        <button class="nav-item" data-page="score">
+          <svg aria-hidden="true"><use href="#i-chart"/></svg><span>تراز و قبولی</span>
+        </button>
+        <button class="nav-item" data-page="average">
+          <svg aria-hidden="true"><use href="#i-cap"/></svg><span>معدل‌گیری</span>
+        </button>
+      </nav>
+
+      <div class="sidebar-tip">
+        <span class="tip-icon"><svg aria-hidden="true"><use href="#i-spark"/></svg></span>
+        <strong>نکته امروز</strong>
+        <p>بعد از هر ۴۵ دقیقه مطالعه، ۱۰ دقیقه استراحت کن.</p>
+      </div>
+      <div class="sidebar-footer">ساخته شده برای نهمی‌ها <span>♥</span></div>
+    </aside>
+
+    <main class="main-content">
+      <header class="topbar">
+        <button class="mobile-menu icon-button" aria-label="باز کردن منو">
+          <svg><use href="#i-menu"/></svg>
+        </button>
+        <div class="topbar-title">
+          <h1 id="pageTitle">سلام، آماده‌ای شروع کنیم؟ <span>👋</span></h1>
+          <p id="pageSubtitle">امروز یک قدم به هدفت نزدیک‌تر شو.</p>
+        </div>
+        <div class="topbar-actions">
+          <span class="today-date" id="todayDate"></span>
+          <button class="icon-button" id="themeToggle" aria-label="فعال کردن حالت تاریک" title="تغییر پوسته">
+            <svg class="sun-icon"><use href="#i-sun"/></svg>
+            <svg class="moon-icon"><use href="#i-moon"/></svg>
+          </button>
+        </div>
+      </header>
+
+      <div class="page-wrap">
+        <section class="page active" id="dashboard" aria-labelledby="dashboard-heading">
+          <h2 id="dashboard-heading" class="sr-only">نمای کلی</h2>
+          <div class="hero-card">
+            <div class="hero-copy">
+              <span class="eyebrow"><svg><use href="#i-spark"/></svg> ابزار هوشمند پایه نهم</span>
+              <h2>هدفت رو حساب کن،<br><em>بعد بهش برس.</em></h2>
+              <p>از مدیریت زمان تا تخمین شانس قبولی؛ هرچیزی که برای یک برنامه‌ریزی دقیق نیاز داری همین‌جاست.</p>
+              <button class="primary-button hero-cta" data-go="score">محاسبه شانس قبولی <svg><use href="#i-arrow"/></svg></button>
+            </div>
+            <div class="hero-visual" aria-hidden="true">
+              <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+              <div class="target-card">
+                <span class="mini-label">هدف من</span>
+                <strong>تیزهوشان</strong>
+                <div class="target-score"><span>تراز هدف</span><b>۸٬۵۰۰</b></div>
+              </div>
+              <div class="floating-pill pill-top">تمرکز <b>۹۰٪</b></div>
+              <div class="floating-pill pill-bottom"><span>✓</span> برنامه امروز</div>
+            </div>
+          </div>
+
+          <div class="section-heading">
+            <div><span class="overline">دسترسی سریع</span><h3>ابزارهای پرکاربرد</h3></div>
+          </div>
+          <div class="tool-grid">
+            <button class="tool-card mint" data-go="timer">
+              <span class="tool-icon"><svg><use href="#i-clock"/></svg></span>
+              <span class="tool-content"><b>تایمر مطالعه</b><small>با تمرکز پیش برو</small></span>
+              <span class="card-arrow"><svg><use href="#i-arrow"/></svg></span>
+            </button>
+            <button class="tool-card lilac" data-go="percent">
+              <span class="tool-icon"><svg><use href="#i-percent"/></svg></span>
+              <span class="tool-content"><b>محاسبه درصد</b><small>با نمره منفی آزمون</small></span>
+              <span class="card-arrow"><svg><use href="#i-arrow"/></svg></span>
+            </button>
+            <button class="tool-card peach" data-go="score">
+              <span class="tool-icon"><svg><use href="#i-chart"/></svg></span>
+              <span class="tool-content"><b>تخمین تراز</b><small>تیزهوشان و نمونه دولتی</small></span>
+              <span class="card-arrow"><svg><use href="#i-arrow"/></svg></span>
+            </button>
+            <button class="tool-card blue" data-go="average">
+              <span class="tool-icon"><svg><use href="#i-cap"/></svg></span>
+              <span class="tool-content"><b>معدل‌گیری</b><small>معدل دقیق کارنامه</small></span>
+              <span class="card-arrow"><svg><use href="#i-arrow"/></svg></span>
+            </button>
+          </div>
+
+          <div class="dashboard-bottom">
+            <div class="quote-card">
+              <svg class="quote-mark"><use href="#i-quote"/></svg>
+              <p>موفقیت، مجموعه‌ای از تلاش‌های کوچک است که هر روز تکرار می‌شوند.</p>
+              <span>— رابرت کالیر</span>
+            </div>
+            <div class="progress-card">
+              <div class="progress-copy"><span>آمادگی امروز</span><strong id="readinessText">یک ابزار را امتحان کن!</strong></div>
+              <div class="progress-ring" id="readinessRing"><span id="readinessPercent">۰٪</span></div>
+            </div>
+          </div>
+        </section>
+
+        <section class="page" id="timer" aria-labelledby="timer-heading">
+          <div class="section-intro">
+            <div><span class="overline">تمرکز عمیق</span><h2 id="timer-heading">تایمر مطالعه</h2><p>زمان را به نفع خودت مدیریت کن.</p></div>
+            <div class="session-stat"><span>جلسات امروز</span><b id="sessionCount">۰</b></div>
+          </div>
+          <div class="timer-layout">
+            <div class="panel timer-panel">
+              <div class="timer-modes" role="group" aria-label="نوع تایمر">
+                <button class="timer-mode active" data-minutes="45">مطالعه</button>
+                <button class="timer-mode" data-minutes="10">استراحت کوتاه</button>
+                <button class="timer-mode" data-minutes="20">استراحت بلند</button>
+              </div>
+              <div class="timer-circle" id="timerCircle">
+                <svg viewBox="0 0 220 220" aria-hidden="true"><circle class="timer-track" cx="110" cy="110" r="99"/><circle class="timer-progress" id="timerProgress" cx="110" cy="110" r="99"/></svg>
+                <div class="timer-time"><span id="timerDisplay">۴۵:۰۰</span><small id="timerStatus">وقت تمرکز</small></div>
+              </div>
+              <div class="timer-controls">
+                <button class="secondary-icon" id="timerReset" aria-label="شروع دوباره"><svg><use href="#i-reset"/></svg></button>
+                <button class="timer-main-button" id="timerStart"><svg><use href="#i-play"/></svg><span>شروع</span></button>
+                <button class="secondary-icon" id="timerSettings" aria-label="تنظیم زمان"><svg><use href="#i-sliders"/></svg></button>
+              </div>
+              <div class="custom-timer hidden" id="customTimer">
+                <label>زمان دلخواه (دقیقه)<input id="customMinutes" type="number" min="1" max="180" value="45"></label>
+                <button class="small-button" id="applyCustomTime">اعمال</button>
+              </div>
+            </div>
+            <aside class="panel timer-aside">
+              <div class="aside-illustration"><svg><use href="#i-book"/></svg></div>
+              <h3>روش ۴۵/۱۰</h3>
+              <p>۴۵ دقیقه فقط روی یک کار تمرکز کن و سپس ۱۰ دقیقه به ذهنت استراحت بده.</p>
+              <ul class="check-list"><li><span>✓</span> گوشی را دور بگذار</li><li><span>✓</span> هدف جلسه را بنویس</li><li><span>✓</span> آب کنار دستت باشد</li></ul>
+            </aside>
+          </div>
+        </section>
+
+        <section class="page" id="percent" aria-labelledby="percent-heading">
+          <div class="section-intro"><div><span class="overline">نتیجه دقیق آزمون</span><h2 id="percent-heading">محاسبه درصد</h2><p>درصد خام را با احتساب نمره منفی حساب کن.</p></div></div>
+          <div class="calculator-layout">
+            <div class="panel form-panel">
+              <div class="panel-heading"><span class="heading-icon lilac"><svg><use href="#i-edit"/></svg></span><div><h3>اطلاعات پاسخ‌نامه</h3><p>تعداد سؤال‌ها را وارد کن.</p></div></div>
+              <div class="input-grid">
+                <label class="field"><span>تعداد کل سؤال</span><input id="totalQuestions" type="number" inputmode="numeric" min="1" value="100"><small>همه سؤال‌های دفترچه</small></label>
+                <label class="field correct"><span>پاسخ درست</span><input id="correctAnswers" type="number" inputmode="numeric" min="0" value="65"><small>تعداد جواب‌های صحیح</small></label>
+                <label class="field wrong"><span>پاسخ غلط</span><input id="wrongAnswers" type="number" inputmode="numeric" min="0" value="15"><small>مشمول نمره منفی</small></label>
+                <label class="field"><span>هر چند غلط = یک درست؟</span><select id="penaltyRatio"><option value="3" selected>۳ پاسخ غلط</option><option value="4">۴ پاسخ غلط</option><option value="2">۲ پاسخ غلط</option><option value="0">بدون نمره منفی</option></select><small>معمولاً سه پاسخ غلط</small></label>
+              </div>
+              <button class="primary-button full-button" id="calculatePercent">محاسبه درصد</button>
+              <p class="form-error" id="percentError" role="alert"></p>
+            </div>
+            <div class="result-card percent-result">
+              <span class="result-label">درصد نهایی شما</span>
+              <div class="big-result" id="percentResult">۶۰٪</div>
+              <div class="result-gauge"><span id="percentGauge"></span></div>
+              <p id="percentMessage">عملکرد خوب؛ برای عالی شدن کمی بیشتر تلاش کن.</p>
+              <div class="result-stats"><div><span>نزده</span><b id="blankAnswers">۲۰</b></div><div><span>نمره خام</span><b id="rawScore">۶۰</b></div><div><span>دقت</span><b id="accuracyScore">۸۱٪</b></div></div>
+              <div class="formula-note"><svg><use href="#i-info"/></svg><span id="formulaText">فرمول: (درست − غلط ÷ ۳) ÷ کل × ۱۰۰</span></div>
+            </div>
+          </div>
+        </section>
+
+        <section class="page" id="score" aria-labelledby="score-heading">
+          <div class="section-intro score-intro"><div><span class="overline">برآورد هوشمند</span><h2 id="score-heading">تراز و شانس قبولی</h2><p>درصد هر درس را وارد و نتیجه‌ات را با کف تقریبی شهر مقایسه کن.</p></div><span class="estimate-badge"><svg><use href="#i-info"/></svg> نتایج تخمینی‌اند</span></div>
+          <div class="exam-switch" role="group" aria-label="نوع آزمون">
+            <button class="active" data-exam="sampad"><svg><use href="#i-star"/></svg><span><b>تیزهوشان</b><small>سمپاد</small></span></button>
+            <button data-exam="nemune"><svg><use href="#i-building"/></svg><span><b>نمونه دولتی</b><small>مدارس برتر دولتی</small></span></button>
+          </div>
+          <div class="score-grid">
+            <div class="panel score-input-panel">
+              <div class="panel-heading compact"><div><h3>درصد درس‌ها</h3><p>درصد با نمره منفی را بنویس.</p></div><button class="text-button" id="fillSample">پر کردن نمونه</button></div>
+              <div class="subject-list" id="subjectList"></div>
+              <div class="location-fields">
+                <label class="field"><span>استان</span><select id="provinceSelect"></select></label>
+                <label class="field"><span>شهر</span><select id="citySelect"></select></label>
+                <label class="field"><span>جنسیت</span><select id="genderSelect"><option value="girl">دختر</option><option value="boy">پسر</option></select></label>
+              </div>
+              <button class="primary-button full-button" id="calculateScore">محاسبه تراز و شانس قبولی</button>
+            </div>
+            <div class="score-results">
+              <div class="result-card score-main-result">
+                <div class="score-top"><span>تراز تخمینی شما</span><span class="chance-pill" id="chancePill">—</span></div>
+                <strong class="score-number" id="scoreResult">—</strong>
+                <div class="cutoff-comparison">
+                  <div class="cutoff-track"><span id="cutoffFill"></span><i id="cutoffMarker"></i></div>
+                  <div class="cutoff-labels"><span>تراز شما</span><span>کف شهر: <b id="cutoffResult">—</b></span></div>
+                </div>
+                <p class="score-message" id="scoreMessage">اطلاعاتت را وارد کن تا نتیجه نمایش داده شود.</p>
+              </div>
+              <div class="panel city-data-card">
+                <div class="city-card-heading"><div><span class="heading-icon peach"><svg><use href="#i-pin"/></svg></span><span><b>راهنمای کف قبولی شهرها</b><small>برآورد بازه تراز سال‌های اخیر</small></span></div><button class="icon-button small" id="toggleCityData" aria-label="نمایش داده شهرها"><svg><use href="#i-chevron"/></svg></button></div>
+                <div class="city-data-list" id="cityDataList"></div>
+              </div>
+              <div class="disclaimer"><svg><use href="#i-info"/></svg><p><b>توجه:</b> این نتیجه تضمین قبولی نیست. تراز واقعی به سطح آزمون، ظرفیت مدرسه، سهمیه، جنسیت و عملکرد داوطلبان همان سال وابسته است.</p></div>
+            </div>
+          </div>
+        </section>
+
+        <section class="page" id="average" aria-labelledby="average-heading">
+          <div class="section-intro"><div><span class="overline">کارنامه من</span><h2 id="average-heading">محاسبه معدل نهم</h2><p>نمره و ضریب درس‌ها را وارد کن تا معدل وزنی محاسبه شود.</p></div></div>
+          <div class="average-layout">
+            <div class="panel average-panel">
+              <div class="average-table-head"><span>نام درس</span><span>نمره از ۲۰</span><span>ضریب</span></div>
+              <div id="averageRows"></div>
+              <button class="add-subject" id="addSubject"><svg><use href="#i-plus"/></svg> افزودن درس دیگر</button>
+            </div>
+            <aside class="result-card average-result">
+              <span class="result-label">معدل وزنی شما</span>
+              <div class="average-orb"><strong id="averageResult">۰٫۰۰</strong><span>از ۲۰</span></div>
+              <span class="average-status" id="averageStatus">نمرات را وارد کن</span>
+              <div class="average-summary"><div><span>مجموع واحد</span><b id="totalCredits">۰</b></div><div><span>بالاترین نمره</span><b id="highestGrade">—</b></div></div>
+              <button class="secondary-button" id="clearGrades"><svg><use href="#i-reset"/></svg> پاک کردن نمره‌ها</button>
+            </aside>
+          </div>
+        </section>
+      </div>
+      <footer class="main-footer"><span>نهم‌یار، ابزار تمرین و برنامه‌ریزی دانش‌آموزان پایه نهم</span><span>نسخه ۱.۰</span></footer>
+    </main>
+  </div>
+  <div class="sidebar-overlay"></div>
+  <div class="toast" id="toast" role="status"><span>✓</span><p></p></div>
+
+  <svg class="svg-sprite" aria-hidden="true">
+    <symbol id="i-home" viewBox="0 0 24 24"><path d="M3 10.8 12 3l9 7.8v9.4a.8.8 0 0 1-.8.8H15v-6H9v6H3.8a.8.8 0 0 1-.8-.8z"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+    <symbol id="i-percent" viewBox="0 0 24 24"><path d="m6 18 12-12"/><circle cx="7" cy="7" r="2"/><circle cx="17" cy="17" r="2"/></symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 20V10m6 10V4m6 16v-7m4 7H2"/></symbol>
+    <symbol id="i-cap" viewBox="0 0 24 24"><path d="m3 9 9-5 9 5-9 5zM7 12v5c3 2 7 2 10 0v-5m4-3v6"/></symbol>
+    <symbol id="i-spark" viewBox="0 0 24 24"><path d="m12 2 1.4 5.1L18 9l-4.6 1.9L12 16l-1.4-5.1L6 9l4.6-1.9zM19 15l.7 2.3L22 18l-2.3.7L19 21l-.7-2.3L16 18l2.3-.7z"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M2 12h2m16 0h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
+    <symbol id="i-moon" viewBox="0 0 24 24"><path d="M20 15.2A8 8 0 0 1 8.8 4 8.3 8.3 0 1 0 20 15.2z"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M19 12H5m6-6-6 6 6 6"/></symbol>
+    <symbol id="i-quote" viewBox="0 0 24 24"><path d="M10 7H5v6h4c0 3-1 4-3 5m13-11h-5v6h4c0 3-1 4-3 5"/></symbol>
+    <symbol id="i-reset" viewBox="0 0 24 24"><path d="M4 4v6h6M5 9a8 8 0 1 1 1 8"/></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24"><path d="m9 6 9 6-9 6z"/></symbol>
+    <symbol id="i-pause" viewBox="0 0 24 24"><path d="M9 6v12m6-12v12"/></symbol>
+    <symbol id="i-sliders" viewBox="0 0 24 24"><path d="M4 7h10m4 0h2M4 17h2m4 0h10M14 4v6M6 14v6"/></symbol>
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M4 5c3-1 6 0 8 2v13c-2-2-5-3-8-2zm16 0c-3-1-6 0-8 2v13c2-2 5-3 8-2z"/></symbol>
+    <symbol id="i-edit" viewBox="0 0 24 24"><path d="m14 5 5 5M4 20l1-5L16 4l4 4L9 19z"/></symbol>
+    <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v6m0-10h.01"/></symbol>
+    <symbol id="i-star" viewBox="0 0 24 24"><path d="m12 3 2.7 5.5 6.1.9-4.4 4.3 1 6.1-5.4-2.9-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z"/></symbol>
+    <symbol id="i-building" viewBox="0 0 24 24"><path d="M4 21V7l8-4 8 4v14M8 10h2m4 0h2m-8 4h2m4 0h2m-6 7v-3h4v3"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 5-8 11-8 11S4 15 4 10a8 8 0 1 1 16 0z"/><circle cx="12" cy="10" r="2"/></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m7 9 5 5 5-5"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+  </svg>
+  <script src="app.js"></script>
+</body>
+</html>
